@@ -7,6 +7,8 @@ Welcome to the En wiki!
 <a href="https://github.com/Nan-nx/Book"><img src='https://img.shields.io/badge/Book-v3.0-purple'/></a>
 <a href="https://www.v2rayfree.eu.org/post/free-v2ray"><img src='https://img.shields.io/badge/Proxy-v2.0-green'/></a>
 
+[![Nan-nx's GitHub stats](https://github-readme-stats.vercel.app/api?username=Nan-nx&show_icons=true&count_private=true&theme=vue)](https://github.com/Nan-nx)
+
 [![Github contribution grid snake animation](https://raw.githubusercontent.com/Nan-nx/Nan-nx/output/github-contribution-grid-snake.svg)](https://github.com/Nan-nx/En)
 
 
