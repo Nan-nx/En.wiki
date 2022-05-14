@@ -9,8 +9,8 @@
 
 
  #### Part
-  ```	
-   	
+  ```
+https://raw.githubusercontent.com/Nan-nx/En/master/Nan-nx.conf	
   ```
  #### Log
   
