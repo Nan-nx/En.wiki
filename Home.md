@@ -1,7 +1,7 @@
 Welcome to the En wiki!
-## <a href="https://t.me/Nan_nx"><img src="hello.gif" width="65px"/></a>
+## <a href="https://t.me/Nan_nx"><img src="https://raw.githubusercontent.com/Nan-nx/Nan-nx/main/hello.gif" width="65px"/></a>
 
-####  All projects are based on Quantumult X, Scriptable and Book in ios device, corresponding to "En", "Scriptable" and "Book", respectively. <img src="Hi.gif" width="20px">
+####  All projects are based on Quantumult X, Scriptable and Book in ios device, corresponding to "En", "Scriptable" and "Book", respectively. <img src="https://raw.githubusercontent.com/Nan-nx/Nan-nx/main/Hi.gif" width="20px">
 
 [![Github contribution grid snake animation](https://raw.githubusercontent.com/Nan-nx/Nan-nx/output/github-contribution-grid-snake.svg)](https://github.com/Nan-nx/En)
 
